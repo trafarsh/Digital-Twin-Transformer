@@ -1,0 +1,19 @@
+{
+    "api_url": "http://localhost:5000/api/sensor-data",
+    "interval": 1.0,
+    "number_of_transformers": 5,
+    "fault_probability": 0.05,
+    "sensor_ranges": {
+        "voltage": {"min": 225, "max": 235},
+        "frequency": {"min": 49.8, "max": 50.2},
+        "power_factor": {"min": 0.85, "max": 0.99},
+        "oil_health": {"min": 80, "max": 100},
+        "humidity": {"min": 30, "max": 70}
+    },
+    "weights": {
+        "temperature": 0.40,
+        "current": 0.25,
+        "voltage": 0.15,
+        "vibration": 0.20
+    }
+}
